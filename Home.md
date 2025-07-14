@@ -106,7 +106,8 @@ Descriptive_Stats	Summary of all features
 
 Saved as: Movie_Success_Predictions.xlsx
 
-##  📌 **Conclusion**
+
+##  📌 Conclusion
 This study showcases a data-driven approach to predicting movie revenue using both structured (budget, IMDb score) and unstructured (plot sentiment) features. Although the predictive accuracy is limited due to scope and data limitations, this project illustrates:
 The power of sentiment as a predictor
 The value of visual storytelling through Excel dashboards
